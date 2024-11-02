@@ -3,7 +3,7 @@ Nesta página contem todas as EAPS do projeto por tipo
 # Contas
 ```mermaid
 flowchart LR
-    A[1. Contas]
+    A[1.Contas]
     
     %% Autenticação
     A --> B1[1.1 Autenticação]
@@ -52,7 +52,7 @@ flowchart LR
 # Anúncios
 ```mermaid
 flowchart LR
-    A[2. Raiz de Agregado Anúncio]
+    A[2.Raiz de Agregado Anúncio]
 
     %% Tipos Fixos após a Raiz de Agregado
     A --> B1[2.1 Tipos Fixos: Beleza, Eletrônicos, Eventos, Moda, Oportunidades de Trabalho, Outros, Pets, Imóveis, Serviços, Brinquedos, Veículos]
