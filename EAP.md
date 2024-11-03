@@ -157,57 +157,79 @@ flowchart LR
 ```mermaid
 flowchart LR
     %% Infraestrutura do Projeto
-    A[1.Infraestrutura do Projeto]
+    A[3.Infraestrutura do Projeto]
 
     %% Banco de Dados e Autenticação
-    A --> A1[1.1 Supabase]
+    A --> A1[3.1 Supabase]
     
     %% Banco de Dados no Supabase
-    A1 --> A1_1[1.1.1 Banco de Dados]
-    A1_1 --> A1_1_1[1.1.1.1 Configuração e Estrutura de Tabelas]
-    A1_1 --> A1_1_2[1.1.1.2 Instalação da Extensão Realtime Table]
-    A1_1 --> A1_1_3[1.1.1.3 Instalação da Extensão PostGIS]
-    A1_1 --> A1_1_4[1.1.1.4 Criação de Índices de Busca]
+    A1 --> A1_1[3.1.1 Banco de Dados]
+    A1_1 --> A1_1_1[3.1.1.1 Configuração e Estrutura de Tabelas]
+    A1_1 --> A1_1_2[3.1.1.2 Instalação da Extensão Realtime Table]
+    A1_1 --> A1_1_3[3.1.1.3 Instalação da Extensão PostGIS]
+    A1_1 --> A1_1_4[3.1.1.4 Criação de Índices de Busca]
     
     %% Autenticação no Supabase
-    A1 --> A1_2[1.1.2 Autenticação]
-    A1_2 --> A1_2_1[1.1.2.1 Configuração de Autenticação com Google]
-    A1_2 --> A1_2_2[1.1.2.2 Regras de Acesso e Permissões]
+    A1 --> A1_2[3.1.2 Autenticação]
+    A1_2 --> A1_2_1[3.1.2.1 Configuração de Autenticação com Google]
+    A1_2 --> A1_2_2[3.1.2.2 Regras de Acesso e Permissões]
 
     %% Gerenciamento de Código e Integração Contínua
-    A --> A2[1.2 Gerenciamento de Código e Integração Contínua]
-    A2 --> A2_1[1.2.1 GitHub]
+    A --> A2[3.2 Gerenciamento de Código e Integração Contínua]
+    A2 --> A2_1[3.2.1 GitHub]
     
     %% Gitflow e Proteção de Branches no GitHub
-    A2_1 --> A2_1_1[1.2.1.1 Gitflow]
-    A2_1 --> A2_1_2[1.2.1.2 Regras de Proteção de Branches]
+    A2_1 --> A2_1_1[3.2.1.1 Gitflow]
+    A2_1 --> A2_1_2[3.2.1.2 Regras de Proteção de Branches]
 
     %% GitHub Actions para Testes e Builds
-    A2_1 --> A2_1_3[1.2.1.3 GitHub Actions]
-    A2_1_3 --> A2_1_3_1[1.2.1.3.1 Configuração de Workflows de Testes Automatizados]
-    A2_1_3 --> A2_1_3_2[1.2.1.3.2 Execução de Pipelines de Build e Testes]
+    A2_1 --> A2_1_3[3.2.1.3 GitHub Actions]
+    A2_1_3 --> A2_1_3_1[3.2.1.3.1 Configuração de Workflows de Testes Automatizados]
+    A2_1_3 --> A2_1_3_2[3.2.1.3.2 Execução de Pipelines de Build e Testes]
 
     %% Ambiente de Desenvolvimento Local
-    A --> A3[1.3 Ambiente de Desenvolvimento Local]
-    A3 --> A3_1[1.3.1 .NET Aspire e Docker]
-    A3_1 --> A3_1_1[1.3.1.1 Configuração do Ambiente .NET Aspire]
-    A3_1 --> A3_1_2[1.3.1.2 Integração com o Projeto]
-    A3_1 --> A3_1_3[1.3.1.3 Configuração do Projeto Seguindo DDD e CQRS]
-    A3_1 --> A3_1_4[1.3.1.4 Integrar Projeto Frontend no Aspire]
+    A --> A3[3.3 Ambiente de Desenvolvimento Local]
+    A3 --> A3_1[3.3.1 .NET Aspire e Docker]
+    A3_1 --> A3_1_1[3.3.1.1 Configuração do Ambiente .NET Aspire]
+    A3_1 --> A3_1_2[3.3.1.2 Integração com o Projeto]
+    A3_1 --> A3_1_3[3.3.1.3 Configuração do Projeto Seguindo DDD e CQRS]
+    A3_1 --> A3_1_4[3.3.1.4 Integrar Projeto Frontend no Aspire]
 
     %% Projeto Assíncrono
-    A --> A4[1.4 Projeto Assíncrono]
+    A --> A4[3.4 Projeto Assíncrono]
 
     %% Mensageria com RabbitMQ
-    A4 --> A4_1[1.4.1 RabbitMQ]
-    A4_1 --> A4_1_1[1.4.1.1 Configuração de Filas para Mensagens Assíncronas]
-    A4_1 --> A4_1_2[1.4.1.2 Configuração de Exchanges para Distribuição de Mensagens]
+    A4 --> A4_1[3.4.1 RabbitMQ]
+    A4_1 --> A4_1_1[3.4.1.1 Configuração de Filas para Mensagens Assíncronas]
+    A4_1 --> A4_1_2[3.4.1.2 Configuração de Exchanges para Distribuição de Mensagens]
 
     %% Tolerância a Falhas e Retry no RabbitMQ
-    A4_1 --> A4_1_3[1.4.1.3 Configuração de Tolerância a Falhas e Retry]
+    A4_1 --> A4_1_3[3.4.1.3 Configuração de Tolerância a Falhas e Retry]
 
     %% Criação de Workers
-    A4 --> A4_2[1.4.2 Criação de Workers]
-    A4_2 --> A4_2_1[1.4.2.1 Definição de Responsabilidades dos Workers]
-    A4_2 --> A4_2_2[1.4.2.2 Implementação de Processamento Assíncrono]
+    A4 --> A4_2[3.4.2 Criação de Workers]
+    A4_2 --> A4_2_1[3.4.2.1 Definição de Responsabilidades dos Workers]
+    A4_2 --> A4_2_2[3.4.2.2 Implementação de Processamento Assíncrono]
+
+```
+
+# Testes
+```mermaid
+flowchart LR
+    %% EAP de Testes
+    T[4. Testes]
+
+    %% Testes Unitários
+    T --> T1[4.1 Testes Unitários]
+    T1 --> T1_1[4.1.1 Testes de Domínio]
+    T1 --> T1_2[4.1.2 Testes de UseCases]
+    T1 --> T1_3[4.1.3 Testes de Serviços]
+    T1 --> T1_5[4.1.5 Cobertura de Código]
+
+    %% Testes de Usabilidade
+    T --> T3[4.3 Testes de Usabilidade]
+    T3 --> T3_1[4.3.1 Testes de Acessibilidade]
+    T3 --> T3_2[4.3.2 Testes de Navegação]
+    T3 --> T3_3[4.3.3 Testes de Experiência do Usuário]
+    T3 --> T3_4[4.3.4 Testes de Feedback e Interatividade]
 ```
