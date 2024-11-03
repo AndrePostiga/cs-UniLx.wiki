@@ -152,3 +152,62 @@ flowchart LR
     B3_3 --> B3_3_3[2.1.2.3.3 Inativar a subcategoria inativará todos os anúncios daquela subcategoria; ativar reativará de volta]
 
 ```
+
+# Infraestrutura
+```mermaid
+flowchart LR
+    %% Infraestrutura do Projeto
+    A[1.Infraestrutura do Projeto]
+
+    %% Banco de Dados e Autenticação
+    A --> A1[1.1 Supabase]
+    
+    %% Banco de Dados no Supabase
+    A1 --> A1_1[1.1.1 Banco de Dados]
+    A1_1 --> A1_1_1[1.1.1.1 Configuração e Estrutura de Tabelas]
+    A1_1 --> A1_1_2[1.1.1.2 Instalação da Extensão Realtime Table]
+    A1_1 --> A1_1_3[1.1.1.3 Instalação da Extensão PostGIS]
+    A1_1 --> A1_1_4[1.1.1.4 Criação de Índices de Busca]
+    
+    %% Autenticação no Supabase
+    A1 --> A1_2[1.1.2 Autenticação]
+    A1_2 --> A1_2_1[1.1.2.1 Configuração de Autenticação com Google]
+    A1_2 --> A1_2_2[1.1.2.2 Regras de Acesso e Permissões]
+
+    %% Gerenciamento de Código e Integração Contínua
+    A --> A2[1.2 Gerenciamento de Código e Integração Contínua]
+    A2 --> A2_1[1.2.1 GitHub]
+    
+    %% Gitflow e Proteção de Branches no GitHub
+    A2_1 --> A2_1_1[1.2.1.1 Gitflow]
+    A2_1 --> A2_1_2[1.2.1.2 Regras de Proteção de Branches]
+
+    %% GitHub Actions para Testes e Builds
+    A2_1 --> A2_1_3[1.2.1.3 GitHub Actions]
+    A2_1_3 --> A2_1_3_1[1.2.1.3.1 Configuração de Workflows de Testes Automatizados]
+    A2_1_3 --> A2_1_3_2[1.2.1.3.2 Execução de Pipelines de Build e Testes]
+
+    %% Ambiente de Desenvolvimento Local
+    A --> A3[1.3 Ambiente de Desenvolvimento Local]
+    A3 --> A3_1[1.3.1 .NET Aspire e Docker]
+    A3_1 --> A3_1_1[1.3.1.1 Configuração do Ambiente .NET Aspire]
+    A3_1 --> A3_1_2[1.3.1.2 Integração com o Projeto]
+    A3_1 --> A3_1_3[1.3.1.3 Configuração do Projeto Seguindo DDD e CQRS]
+    A3_1 --> A3_1_4[1.3.1.4 Integrar Projeto Frontend no Aspire]
+
+    %% Projeto Assíncrono
+    A --> A4[1.4 Projeto Assíncrono]
+
+    %% Mensageria com RabbitMQ
+    A4 --> A4_1[1.4.1 RabbitMQ]
+    A4_1 --> A4_1_1[1.4.1.1 Configuração de Filas para Mensagens Assíncronas]
+    A4_1 --> A4_1_2[1.4.1.2 Configuração de Exchanges para Distribuição de Mensagens]
+
+    %% Tolerância a Falhas e Retry no RabbitMQ
+    A4_1 --> A4_1_3[1.4.1.3 Configuração de Tolerância a Falhas e Retry]
+
+    %% Criação de Workers
+    A4 --> A4_2[1.4.2 Criação de Workers]
+    A4_2 --> A4_2_1[1.4.2.1 Definição de Responsabilidades dos Workers]
+    A4_2 --> A4_2_2[1.4.2.2 Implementação de Processamento Assíncrono]
+```
