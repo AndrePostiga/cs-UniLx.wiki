@@ -217,7 +217,7 @@ flowchart LR
 ```mermaid
 flowchart LR
     %% EAP de Testes
-    T[4. Testes]
+    T[4.Testes]
 
     %% Testes Unitários
     T --> T1[4.1 Testes Unitários]
